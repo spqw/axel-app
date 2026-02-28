@@ -2,7 +2,7 @@
   <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/txtx/axel-app/main/docs/assets/axel-github-dark.png">
       <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/txtx/axel-app/main/docs/assets/axel-github-light.png">
-      <img alt="Surfpool is the best place to train before surfing Solana" style="max-width: 60%;">
+      <img alt="Axel — orchestrate AI agents across git worktrees" style="max-width: 60%;">
   </picture>
 </div>
 
